@@ -88,3 +88,13 @@ body {
   }
 }
 
+.perfil-futbolista {
+  height: 140px;
+  width: 140px;
+}
+
+.momento-historico {
+  height: 500px;
+  width: 500px;
+}
+
